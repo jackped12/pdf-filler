@@ -1,0 +1,36 @@
+{
+  "name": "pdf-filler-app",
+  "version": "1.0.0",
+  "description": "A Python-based PDF filler application with Tkinter GUI, using Adobe Acrobat for form filling and signing, packaged as a standalone executable.",
+  "main": "pdf_filler.py",
+  "scripts": {
+    "build": "pyinstaller --onefile --windowed --name PDFFillerApp pdf_filler.py",
+    "start": "python pdf_filler.py",
+    "clean": "rm -rf build dist *.spec",
+    "test": "echo \"No tests defined yet\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jackped12/pdf-filler-app.git"
+  },
+  "author": "Jackson Pedvis",
+  "license": "JEEKE SQUAD",
+  "bugs": {
+    "url": "https://github.com/jackped12/pdf-filler-app/issues"
+  },
+  "homepage": "https://github.com/jackped12/pdf-filler-app#readme",
+  "devDependencies": {
+    "pyinstaller": "^6.10.0"
+  },
+  "keywords": [
+    "pdf",
+    "form-filler",
+    "adobe-acrobat",
+    "tkinter",
+    "python",
+    "executable"
+  ],
+  "engines": {
+    "python": ">=3.8"
+  }
+}
